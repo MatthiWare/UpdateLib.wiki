@@ -83,7 +83,7 @@ This is the actual `Updater` class. This class will allow you to easily add upda
 ```
 
 ## Example Usage
-```
+```C#
     static class Program
     {
         /// <summary>
