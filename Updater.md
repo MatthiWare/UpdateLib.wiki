@@ -2,6 +2,7 @@
 This is the actual `Updater` class. This class will allow you to easily add updating on your client machine with minimal configuration. 
 
 ## API
+```C#
     // Client side updater logic
     public sealed class Updater
     {
@@ -79,8 +80,10 @@ This is the actual `Updater` class. This class will allow you to easily add upda
         public CheckForUpdatesTask CheckForUpdatesAsync();
         public CheckForUpdatesTask CheckForUpdatesAsync(IWin32Window owner);
     }
+```
 
 ## Example Usage
+```
     static class Program
     {
         /// <summary>
@@ -108,3 +111,4 @@ This is the actual `Updater` class. This class will allow you to easily add upda
                 .Initialize();
         }
     }
+```
